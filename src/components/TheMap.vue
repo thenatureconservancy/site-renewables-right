@@ -66,7 +66,7 @@ onMounted(() => {
   let bats = new MapImageLayer({
     url: 'https://cumulus-ags.tnc.org/arcgis/rest/services/nascience/CCS_Rasters/MapServer',
     id: 'bats',
-    sublayers: [{ id: 71 }],
+    sublayers: [{ id: 87 }],
     visible: false,
     opacity: 1,
   })
@@ -87,7 +87,7 @@ onMounted(() => {
   let prairieGrouse = new MapImageLayer({
     url: 'https://cumulus-ags.tnc.org/arcgis/rest/services/nascience/CCS_Rasters/MapServer',
     id: 'prairieGrouse',
-    sublayers: [{ id: 78 }],
+    sublayers: [{ id: 79 }],
     visible: false,
     opacity: 1,
   })

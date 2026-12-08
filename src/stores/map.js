@@ -822,7 +822,7 @@ export const useMapStore = defineStore('mapStore', () => ({
     
     const rasters = [
 
-      { name: 'Bats_10_Final_02_NoCA_5070', elid: 'bats', values: [1,2] },
+      { name: 'Bats2_NoCA_5070', elid: 'bats', values: [1,2,3] },
       { name: 'BigGame_08_NoCA_5070', elid: 'bigGameSolar', values: [1]},
       { name: 'Birds_05_NoCA_5070', elid: 'birdsWind', values: [1] },
       { name: 'IntactHabitats_HMI200_20260518_NoCA_R_5070', elid: 'landscapeIntactness', values: [2] },

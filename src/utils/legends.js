@@ -22,8 +22,9 @@ export const CUSTOM_LEGENDS = {
   bats: {
     type: 'discrete',
     items: [
-      { label: 'Threatened and endangered species', color: '#3f8edc' },
-      { label: 'Non-listed species', color: '#8f8f8f' },
+      { label: 'Bat habitat', color: '#BDBEBE' },
+      { label: 'Risk to migratory tree bats', color: '#3F8EDC' },
+      { label: 'Risk to federally listed bats', color: '#E5AD42' },
     ],
   },
   resilientConnected: {
