@@ -6,7 +6,7 @@ import vue from '@vitejs/plugin-vue'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '',
+  base: '/cleanenergycompass/',
   plugins: [
     vue({
       template: {
@@ -25,5 +25,10 @@ export default defineConfig({
   },
   define: {
     'process.env': {},
+  },
+   build: {
+    outDir: "../site-renewables-right-dist",
+    // outDir: 'C:\Users\melanie.bruce\Documents\GitHub\palau-aquaculture-dist', // <-- Change your folder name here
+    emptyOutDir: true, // Optional: Cleans the folder before each build
   },
 })
