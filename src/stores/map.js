@@ -1188,8 +1188,8 @@ export const useMapStore = defineStore('mapStore', () => ({
 
     // --- Wind / Solar: use the pre-computed union raster for the category ---
     const unionName = this.category === 'wind'
-      ? 'conservation_union_wind'
-      : 'conservation_union_solar'
+      ? 'conservation_union_wind2'
+      : 'conservation_union_solar2'
 
     const imageLayer = document.querySelector('arcgis-map').map.findLayerById('imageLayer')
     const ALBERS = new SpatialReference({ wkid: 5070 })
