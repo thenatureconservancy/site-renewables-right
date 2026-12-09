@@ -22,9 +22,9 @@ export const CUSTOM_LEGENDS = {
   bats: {
     type: 'discrete',
     items: [
-      { label: 'Bat habitat', color: '#BDBEBE' },
+      { label: 'Bat habitat', color: '#E5AD42' },
       { label: 'Risk to migratory tree bats', color: '#3F8EDC' },
-      { label: 'Risk to federally listed bats', color: '#E5AD42' },
+      { label: 'Risk to federally listed bats', color: '#BDBEBE' },
     ],
   },
   resilientConnected: {
