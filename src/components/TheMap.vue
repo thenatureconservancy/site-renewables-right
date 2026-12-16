@@ -167,6 +167,12 @@ onMounted(() => {
     visible: false,
     opacity: 0.8,
   })
+  let coalash = new FeatureLayer({
+    url: 'https://services.arcgis.com/F7DSX1DSNSiWmOqh/arcgis/rest/services/SRR_AGOL_Vector/FeatureServer/10',
+    id: 'coalash',
+    visible: false,
+    opacity: 0.8,
+  })
   // agriculture
   let highestag = new MapImageLayer({
     url: 'https://cumulus-ags.tnc.org/arcgis/rest/services/nascience/CCS_Rasters/MapServer',
@@ -573,6 +579,7 @@ onMounted(() => {
       waterLimited,
       brownfields,
       abandonedmines,
+      coalash,
       cjest,
       cjestFL,
       lassoSolar,
@@ -1050,5 +1057,4 @@ calcite-slider {
 .esri-view .esri-view-surface--touch-none:focus::after {
   outline: none !important;
 }
-
 </style>

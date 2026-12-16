@@ -317,6 +317,14 @@ export const useMapStore = defineStore('mapStore', () => ({
             infoHow: `The Nature Conservancy developed the Clean Energy Compass to help accelerate a clean energy transition by improving outcomes for climate, conservation and communities—the 3Cs. The tool should be used as a starting point to identify potential conservation and community considerations early in the planning process, not as a standalone siting or decision-making tool. For practical guidance and resources to help navigate these considerations, visit the Compass Resource Hub at <a href="http://www.nature.org/cleanenergycompass" target="_blank">www.nature.org/cleanenergycompass</a>.`,
             longDescription: 'This layer depicts sites (over 10 acres) which are identified as Brownfields by the US Environmental Protection Agency (EPA), defined as abandoned, underused, or idled commercial or industrial properties whose redevelopment or expansion may be complicated by the presence or potential presence of a hazardous pollutant. These sites may present an opportunity for renewable energy development after further site assessment and feasibility analysis. This data layer is a selection of the EPA’s RE-Powering America’s Land Initiative data. ',
           },
+           {
+            index: 15, elid: 'coalash', filter: true, visible: false, visibleModel: false, opacity: 0.9,
+            category: 'both', title: 'Coal Ash Sites',  
+            infoAbout: ` `,
+            infoWhy: ` `,
+            infoHow: ` `,
+            longDescription: '',
+          },
         ],
       },
     ],
@@ -1042,6 +1050,11 @@ export const useMapStore = defineStore('mapStore', () => ({
 
     { name: 'Brownfields over 50 acres', elid: 'brownfields',
       featureUrl: 'https://services.arcgis.com/F7DSX1DSNSiWmOqh/arcgis/rest/services/SRR_AGOL_Vector/FeatureServer/8',
+      summaryType: 'count' },
+
+    
+    { name: 'Coal Ash Sites', elid: 'coalash',
+      featureUrl: 'https://services.arcgis.com/F7DSX1DSNSiWmOqh/arcgis/rest/services/SRR_AGOL_Vector/FeatureServer/10',
       summaryType: 'count' },
     
     {name: 'Native Lands', elid: 'nativeLands',

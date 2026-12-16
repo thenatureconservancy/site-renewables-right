@@ -13,9 +13,9 @@ import { computed } from 'vue'
 import { resolveLegend } from '@/utils/legends'
 
 const props = defineProps({
-  layer:  { type: Object, default: null },   // pass a layer → auto-resolve
-  legend: { type: Object, default: null },   // OR pass a normalized spec directly
-  size:   { type: Number, default: 14 },     // swatch square size (px)
+  layer: { type: Object, default: null }, // pass a layer → auto-resolve
+  legend: { type: Object, default: null }, // OR pass a normalized spec directly
+  size: { type: Number, default: 14 }, // swatch square size (px)
   showLabels: { type: Boolean, default: true },
   compact: { type: Boolean, default: false }, // diagonal cascade / gradient chip
 })
@@ -23,8 +23,8 @@ const props = defineProps({
 const spec = computed(() => props.legend || resolveLegend(props.layer))
 
 // --- compact cascade sizing (diagonal overlapping squares) ---
-const CHIP = 11     // each little square in a cascade
-const OFFSET = 4    // diagonal step between squares
+const CHIP = 11 // each little square in a cascade
+const OFFSET = 4 // diagonal step between squares
 
 const cascadeSize = computed(() => {
   const n = spec.value?.items?.length || 1
@@ -33,6 +33,15 @@ const cascadeSize = computed(() => {
 })
 
 function symbolStyle(s) {
+  if (s.shape === 'circle') {
+    return {
+      width: '11px',
+      height: '11px',
+      'border-radius': '50%',
+      border: '1px solid rgba(0, 0, 0, 0.15)',
+      background: `${s.color}`,
+    }
+  }
   if (s.shape === 'triangle') {
     return {
       borderLeft: '6px solid transparent',
@@ -50,11 +59,7 @@ function symbolStyle(s) {
     <!-- ===================== COMPACT MODE ===================== -->
 
     <!-- COMPACT DISCRETE: diagonal overlapping cascade -->
-    <div
-      v-if="compact && spec.type === 'discrete'"
-      class="legend-cascade"
-      :style="cascadeSize"
-    >
+    <div v-if="compact && spec.type === 'discrete'" class="legend-cascade" :style="cascadeSize">
       <span
         v-for="(item, i) in spec.items"
         :key="i"
@@ -123,7 +128,11 @@ function symbolStyle(s) {
 
     <!-- IMAGE fallback (legacy base64 / png) -->
     <div v-else-if="spec.type === 'image'" class="legend-row">
-      <img :src="spec.src" :style="{ width: spec.width ? spec.width + 'px' : 'auto' }" alt="legend" />
+      <img
+        :src="spec.src"
+        :style="{ width: spec.width ? spec.width + 'px' : 'auto' }"
+        alt="legend"
+      />
     </div>
   </div>
 </template>
@@ -205,6 +214,12 @@ function symbolStyle(s) {
   width: 11px;
   height: 11px;
   transform: rotate(45deg);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+.symbol-circle {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
   border: 1px solid rgba(0, 0, 0, 0.15);
 }
 

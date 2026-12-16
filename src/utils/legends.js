@@ -22,9 +22,10 @@ export const CUSTOM_LEGENDS = {
   bats: {
     type: 'discrete',
     items: [
-      { label: 'Bat habitat', color: '#BDBEBE' },
-      { label: 'Risk to migratory tree bats', color: '#3F8EDC' },
       { label: 'Risk to federally listed bats', color: '#E5AD42' },
+      { label: 'Risk to migratory tree bats', color: '#3F8EDC' },
+      { label: 'Bat habitat', color: '#BDBEBE' },
+ 
     ],
   },
   resilientConnected: {
@@ -55,6 +56,7 @@ export const CUSTOM_LEGENDS = {
   },
   abandonedmines: { type: 'symbol', shape: 'triangle', color: '#c78b2c', label: 'Former Mine Lands' },
   brownfields:    { type: 'symbol', shape: 'diamond',  color: '#56b7b1', label: 'Brownfields' },
+  coalash:    { type: 'symbol', shape: 'circle',  color: '#564F87', label: 'Coal Ash Sites' },
 }
 
 // --- 2. Migrated square colors (decoded from the old base64 legendImg) --------
